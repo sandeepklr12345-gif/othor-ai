@@ -252,5 +252,7 @@ through the same plug-in entry-point group (`othor.plugins`) this repository exp
 **Try the Enterprise Edition hosted:** a [14-day free trial on othor.ai](https://othor.ai), no
 credit card needed.
 
+<img src="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/58e17ee3f0b63732ab9feb02069dbad16c84ff58/metro/routes/skyline.svg" width="100%" alt="" />
+
 [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) ·
 [Apache-2.0](LICENSE) · "Othor AI" is a registered trademark ([TRADEMARKS.md](TRADEMARKS.md))
